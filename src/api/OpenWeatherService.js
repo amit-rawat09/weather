@@ -1,7 +1,7 @@
 const GEO_API_URL = 'https://wft-geo-db.p.rapidapi.com/v1/geo';
 
 const WEATHER_API_URL = 'https://api.openweathermap.org/data/2.5';
-const WEATHER_API_KEY = 'Your API KEY';
+const WEATHER_API_KEY = 'dec832e37702c33901af87c2dc3b1d64';
 
 const GEO_API_OPTIONS = {
   method: 'GET',
@@ -13,7 +13,7 @@ const GEO_API_OPTIONS = {
 
 export async function fetchWeatherData(lat, lon) {
   try {
-    let [weatherPromise, forcastPromise] = await Promise.all([
+    let [weatherPromise, forcastPromise] = await Promise.all([ 
       fetch(
         `${WEATHER_API_URL}/weather?lat=${lat}&lon=${lon}&appid=${WEATHER_API_KEY}&units=metric`
       ),
